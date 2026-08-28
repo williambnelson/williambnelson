@@ -11,7 +11,7 @@ use of AI in cybersecurity workflows.
 - SIEM and detection engineering
 - Microsoft Sentinel and KQL
 - AI-assisted security analysis with human validation
-- 
+
 ## Featured Projects
 
 ### Security Onion SOC & Vulnerability Lab
