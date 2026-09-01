@@ -7,9 +7,8 @@ use of AI in cybersecurity workflows.
 - SOC alert triage and investigation
 - Security Onion, Suricata, and Zeek
 - Vulnerability assessment and remediation
-- Threat hunting and incident response
-- SIEM and detection engineering
-- Microsoft Sentinel and KQL
+- Incident response
+- SIEM
 - AI-assisted security analysis with human validation
 
 ## Current Projects
@@ -22,6 +21,12 @@ investigating, and remediating controlled attacks.
 Evaluated vulnerabilities using scanning tools and AI-assisted analysis,
 with manual validation of severity, remediation, and false positives.
 
+## Currently Learning
+- Microsoft SC-200
+- Microsoft Sentinel
+- KQL
+- Threat hunting
+- Detection engineering
 
 ## Certifications
 CompTIA Security+, CompTIA CySA+, CompTIA PenTest+, Cisco CyberOps Associate
