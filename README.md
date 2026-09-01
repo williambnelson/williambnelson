@@ -1,7 +1,5 @@
 # William Nelson
-Cybersecurity and Computer Science graduate focused on security operations,
-threat detection, vulnerability management, incident response, and practical
-use of AI in cybersecurity workflows.
+Cybersecurity and Computer Science graduate focused on security operations, threat detection, vulnerability management, incident response, and practical use of AI in cybersecurity workflows.
 
 ## Cybersecurity Focus
 - SOC alert triage and investigation
@@ -11,15 +9,12 @@ use of AI in cybersecurity workflows.
 - SIEM
 - AI-assisted security analysis with human validation
 
-## Current Projects
+## Current Project
 
-### Security Onion SOC & Vulnerability Lab
-Built and operate an isolated cybersecurity lab for generating, detecting,
-investigating, and remediating controlled attacks.
+### Security Onion SOC Lab
+Built and operated an isolated cybersecurity lab for generating, detecting, investigating, and remediating controlled attacks. Evaluated vulnerabilities using scanning tools and AI-assisted analysis, with manual validation of severity, remediation, and false positives.
 
-### AI-Assisted Vulnerability Triage
-Evaluated vulnerabilities using scanning tools and AI-assisted analysis,
-with manual validation of severity, remediation, and false positives.
+[View Security Onion SOC Lab](https://github.com/williambnelson/security-onion-soc-lab)
 
 ## Currently Learning
 - Microsoft SC-200
@@ -32,5 +27,4 @@ with manual validation of severity, remediation, and false positives.
 CompTIA Security+, CompTIA CySA+, CompTIA PenTest+, Cisco CyberOps Associate
 
 ## Current Focus
-Microsoft SC-200 preparation and continued hands-on SOC,
-threat-hunting, and detection-engineering work.
+Microsoft SC-200 preparation and continued hands-on SOC, threat-hunting, and detection-engineering work.
