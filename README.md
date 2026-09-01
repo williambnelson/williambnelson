@@ -12,7 +12,7 @@ use of AI in cybersecurity workflows.
 - Microsoft Sentinel and KQL
 - AI-assisted security analysis with human validation
 
-## Featured Projects
+## Current Projects
 
 ### Security Onion SOC & Vulnerability Lab
 Built and operate an isolated cybersecurity lab for generating, detecting,
